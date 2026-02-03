@@ -1,0 +1,27 @@
+* {
+     box-sizing: border-box;
+     font-family: Arial, sans-serif;
+}
+
+/* Page look like forwarded message */
+.link-page {
+     background: #121212;
+     color: #e0e0e0;
+     padding: 30px;
+}
+
+/* Forwarded text */
+.forwarded {
+     color: #9aa0a6;
+     font-size: 14px;
+     margin-bottom: 8px;
+     font-style: italic;
+}
+
+/* Plain link */
+.plain-link {
+     color: #00ff90;
+     font-size: 16px;
+     text-decoration: underline;
+     word-break: break-all;
+}
